@@ -17,7 +17,7 @@
 
 《从零构建大语言模型》是一门面向中文学习者的大语言模型原理与编程实践课程。
 
-本课程从最基础的文本处理出发，逐步深入词嵌入、自注意力机制、Transformer 架构、GPT 模型构建、模型预训练、文本生成以及模型微调。
+本课程从最基础的文本处理出发，逐步深入词嵌入、自注意力机制、Transformer 架构、GPT 模型构建、模型预训练以及文本生成。
 
 我们不仅学习如何使用大语言模型，更重要的是理解大语言模型是如何被构建出来的。
 
@@ -37,20 +37,17 @@
 - 实现基于 Decoder-only Transformer 架构的 GPT 模型。
 - 使用自己的文本数据预训练 GPT。
 - 理解 Loss Function、Backpropagation 和模型优化过程。
-- 实现 Temperature Scaling 和 Top-k Sampling 等文本生成策略。
 - 保存、加载并使用训练完成的模型。
-- 加载 GPT-2 预训练权重。
-- 对大语言模型进行分类微调和指令微调。
 
 ## 📚 课程目录
 
-课程分为四个部分，共十二个核心模块。
+课程分为三个部分，共九个核心模块。
 
 ### Part I：基础知识
 
 | 模块 | 课程主题 | 核心内容 |
 |---|---|---|
-| 01 | 大语言模型入门 | LLM、Transformer、GPT、预训练与微调 |
+| 01 | 大语言模型入门 | LLM、Transformer、GPT、预训练 |
 | 02 | PyTorch 基础 | Tensor、Autograd、神经网络、训练循环 |
 | 03 | 文本分词 | Tokenization、Vocabulary、Token ID、BPE |
 | 04 | 词嵌入与数据准备 | Embedding、Dataset、DataLoader |
@@ -146,7 +143,7 @@ jupyter notebook
 |---|---|
 | CPU | 基础知识、Attention 实验、模型构建 |
 | Apple Silicon GPU（MPS） | 小型 GPT 模型训练 |
-| NVIDIA GPU（CUDA） | 加速模型训练与微调 |
+| NVIDIA GPU（CUDA） | 加速模型训练 |
 | Google Colab | 云端 Notebook 与 GPU 实验 |
 
 建议根据设备的计算能力和内存大小调整模型配置、Batch Size 和训练轮数。
@@ -169,7 +166,7 @@ jupyter notebook
 - **从零实现**：使用 PyTorch 逐步实现 GPT 的核心组件，而不是直接调用封装好的 GPT 模型。
 - **原理与代码结合**：通过数学公式、可视化和代码实验理解模型。
 - **张量维度分析**：跟踪数据在模型内部的形状变化。
-- **完整技术链路**：覆盖数据处理、模型构建、预训练、推理和微调。
+- **完整技术链路**：覆盖数据处理、模型构建、预训练、推理。
 - **项目驱动**：通过实际项目验证所学知识。
 - **循序渐进**：从基础 Python 和 PyTorch 逐步过渡到完整的大语言模型。
 
